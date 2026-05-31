@@ -19,7 +19,7 @@ Customer churn directly impacts revenue and business growth. Understanding why c
   ## Analysis Performed
 
   1. Churn Distribution
-    - Analyzed the propotion of customers who stayed versus customers who churned.
+     - Analyzed the propotion of customers who stayed versus customers who churned.
   2. Monthly Charges Analysis
      - Examined the relationship between monthly subscription charges and customer churn.
   3. Customer Tenure Analysis
